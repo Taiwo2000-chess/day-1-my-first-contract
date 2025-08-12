@@ -1,0 +1,24 @@
+[submodule "lib/forge-std"]
+	path = lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "fundme/lib/forge-std"]
+	path = fundme/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "fundme/lib/chainlink-brownie-contracts"]
+	path = fundme/lib/chainlink-brownie-contracts
+	url = https://github.com/smartcontractkit/chainlink-brownie-contracts
+[submodule "fundme/bank.sol/lib/forge-std"]
+	path = fundme/bank.sol/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "fundme/counter-project/lib/forge-std"]
+	path = fundme/counter-project/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "fundme/counter-project/TokenVault/lib/forge-std"]
+	path = fundme/counter-project/TokenVault/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "fundme/counter-project/TokenVault/lib/openzeppelin-contracts"]
+	path = fundme/counter-project/TokenVault/lib/openzeppelin-contracts
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts
+[submodule "fundme/counter-project/TokenVault/Hello-Blockchain/lib/forge-std"]
+	path = fundme/counter-project/TokenVault/Hello-Blockchain/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
